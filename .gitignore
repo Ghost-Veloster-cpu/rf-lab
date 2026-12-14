@@ -1,0 +1,17 @@
+# Local recordings and configuration
+/data/raw/
+.env
+
+# MATLAB
+*.asv
+*.m~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
